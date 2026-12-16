@@ -1,0 +1,19 @@
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Local database configuration
+/config/database.local.php
+/config/db.local.php
+
+# Dependencies
+/vendor/
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
