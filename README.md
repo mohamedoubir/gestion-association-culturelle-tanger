@@ -14,9 +14,6 @@ Ce projet permet de faciliter la gestion des activités, des événements et des
 - PDO
 - HTML5
 - CSS3
-- JavaScript
-- Architecture MVC
-
 ## Fonctionnalités
 
 - Authentification de l'administrateur.
